@@ -1,0 +1,23 @@
+E:\LT WINDOW\slQuanLyThuVien\Business_Tier\bin\Debug\Business_Tier.dll
+E:\LT WINDOW\slQuanLyThuVien\Business_Tier\bin\Debug\Business_Tier.pdb
+E:\LT WINDOW\slQuanLyThuVien\Business_Tier\bin\Debug\Data_Tier.dll
+E:\LT WINDOW\slQuanLyThuVien\Business_Tier\bin\Debug\Data_Tier.pdb
+E:\LT WINDOW\slQuanLyThuVien\Business_Tier\obj\Debug\ResolveAssemblyReference.cache
+E:\LT WINDOW\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.dll
+E:\LT WINDOW\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.pdb
+D:\slQuanLyThuVien\Business_Tier\bin\Debug\Business_Tier.dll
+D:\slQuanLyThuVien\Business_Tier\bin\Debug\Business_Tier.pdb
+D:\slQuanLyThuVien\Business_Tier\bin\Debug\Data_Tier.dll
+D:\slQuanLyThuVien\Business_Tier\bin\Debug\Data_Tier.pdb
+D:\slQuanLyThuVien\Business_Tier\obj\Debug\ResolveAssemblyReference.cache
+D:\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.dll
+D:\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.pdb
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\bin\Debug\Business_Tier.dll
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\bin\Debug\Business_Tier.pdb
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\bin\Debug\Data_Tier.dll
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\bin\Debug\Data_Tier.pdb
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.csproj.AssemblyReference.cache
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.csproj.CoreCompileInputs.cache
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\obj\Debug\Business.29F60096.Up2Date
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.dll
+D:\[Sharecode.vn] De tai quan ly thu vien full code c#  bao cao\[Sharecode.vn] De tai quan ly thu vien full code c# +bao cao\slQuanLyThuVien\Business_Tier\obj\Debug\Business_Tier.pdb
